@@ -35,6 +35,7 @@ source_file = [
     'Accessor.cpp',
     'Animation.cpp',
     'Blending.cpp',
+    'Bounce.cpp',
     'BoundingBox.cpp',
     'Clipping.cpp',
     'CustomTransform.cpp',
